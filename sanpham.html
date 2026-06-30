@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16100c" />
+  <title>Sản Phẩm - Ember Coffee</title>
+  <meta name="description" content="Khám phá menu Ember Coffee: cà phê hạt rang xay, đồ uống, bánh ngọt và combo ưu đãi." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles/default.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Menu</span>
+        <h1>Tất cả sản phẩm</h1>
+        <p>Cà phê đặc sản, đồ uống pha chế, bánh ngọt và những combo ưu đãi hấp dẫn.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="shop-toolbar">
+        <div class="filters" id="filters"></div>
+        <div class="toolbar-right">
+          <input type="search" id="search" class="input" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm" />
+          <select id="sort" class="input" aria-label="Sắp xếp">
+            <option value="default">Sắp xếp</option>
+            <option value="low">Giá: Thấp → Cao</option>
+            <option value="high">Giá: Cao → Thấp</option>
+            <option value="name">Tên A → Z</option>
+          </select>
+        </div>
+      </div>
+      <p class="result-count muted" id="result-count"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>Không tìm thấy sản phẩm phù hợp.</p>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/sanpham.js"></script>
+  <script src="scripts/chatbot.js"></script>
+  <script>initLayout("sanpham")</script>
+</body>
+</html>

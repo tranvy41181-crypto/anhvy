@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16100c" />
+  <title>Tài Khoản - Ember Coffee</title>
+  <meta name="description" content="Đăng nhập hoặc đăng ký tài khoản Ember Coffee." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles/default.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Tài khoản</span>
+        <h1 id="account-title">Tài khoản của bạn</h1>
+      </div>
+    </section>
+
+    <section class="container section">
+      <!-- Khi chưa đăng nhập -->
+      <div class="auth-wrap" id="auth-wrap">
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-tab="login">Đăng nhập</button>
+          <button class="auth-tab" data-tab="register">Đăng ký</button>
+        </div>
+
+        <form class="auth-form" id="login-form">
+          <label class="field"><span>Email *</span><input class="input" type="email" name="email" required /></label>
+          <label class="field"><span>Mật khẩu *</span><input class="input" type="password" name="password" required /></label>
+          <button class="btn btn-primary btn-block" type="submit">Đăng nhập</button>
+          <p class="muted auth-hint">Demo: nhập email & mật khẩu bất kỳ để đăng nhập.</p>
+        </form>
+
+        <form class="auth-form" id="register-form" hidden>
+          <label class="field"><span>Họ và tên *</span><input class="input" name="name" required /></label>
+          <label class="field"><span>Email *</span><input class="input" type="email" name="email" required /></label>
+          <label class="field"><span>Mật khẩu *</span><input class="input" type="password" name="password" required minlength="6" /></label>
+          <button class="btn btn-primary btn-block" type="submit">Tạo tài khoản</button>
+        </form>
+      </div>
+
+      <!-- Khi đã đăng nhập -->
+      <div class="account-panel" id="account-panel" hidden>
+        <div class="account-card">
+          <div class="account-avatar" id="account-avatar">E</div>
+          <div>
+            <h3 id="account-name">Khách hàng</h3>
+            <p class="muted" id="account-email">email@example.com</p>
+          </div>
+          <button class="btn btn-ghost" id="logout-btn">Đăng xuất</button>
+        </div>
+
+        <div class="account-grid">
+          <a class="account-tile" href="giohang.html">
+            <strong>Giỏ hàng</strong><span class="muted">Xem các sản phẩm đã chọn</span>
+          </a>
+          <a class="account-tile" href="sanpham.html">
+            <strong>Mua sắm</strong><span class="muted">Khám phá sản phẩm mới</span>
+          </a>
+          <a class="account-tile" href="khuyenmai.html">
+            <strong>Ưu đãi</strong><span class="muted">Mã giảm giá dành cho bạn</span>
+          </a>
+          <a class="account-tile" href="lienhe.html">
+            <strong>Hỗ trợ</strong><span class="muted">Liên hệ với chúng tôi</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/taikhoan.js"></script>
+  <script src="scripts/chatbot.js"></script>
+  <script>initLayout("")</script>
+</body>
+</html>

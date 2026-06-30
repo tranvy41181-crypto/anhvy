@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16100c" />
+  <title>Khuyến Mãi - Ember Coffee</title>
+  <meta name="description" content="Combo ưu đãi và khuyến mãi hấp dẫn tại Ember Coffee, giảm đến 25%." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles/default.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero promo-hero">
+      <div class="container">
+        <span class="eyebrow">Ưu đãi đặc biệt</span>
+        <h1>Khuyến mãi hôm nay</h1>
+        <p>Tiết kiệm đến 25% với các combo cà phê & bánh được tuyển chọn. Số lượng có hạn!</p>
+      </div>
+    </section>
+
+    <!-- Combo nổi bật -->
+    <section class="container section">
+      <div class="section-head"><div><span class="eyebrow">Combo</span><h2>Combo giảm giá</h2></div></div>
+      <div class="product-grid" id="combo-grid"></div>
+    </section>
+
+    <!-- Mã giảm giá -->
+    <section class="container section">
+      <div class="section-head"><div><span class="eyebrow">Voucher</span><h2>Mã giảm giá</h2></div></div>
+      <div class="voucher-grid">
+        <div class="voucher">
+          <div class="voucher-left"><strong>15%</strong><span>GIẢM</span></div>
+          <div class="voucher-body">
+            <h4>EMBER15</h4>
+            <p>Cho đơn hàng từ 200.000đ</p>
+            <button class="btn btn-ghost btn-sm copy-code" data-code="EMBER15">Sao chép mã</button>
+          </div>
+        </div>
+        <div class="voucher">
+          <div class="voucher-left"><strong>30K</strong><span>GIẢM</span></div>
+          <div class="voucher-body">
+            <h4>FREESHIP</h4>
+            <p>Miễn phí giao hàng toàn quốc</p>
+            <button class="btn btn-ghost btn-sm copy-code" data-code="FREESHIP">Sao chép mã</button>
+          </div>
+        </div>
+        <div class="voucher">
+          <div class="voucher-left"><strong>50K</strong><span>GIẢM</span></div>
+          <div class="voucher-body">
+            <h4>NEWBIE50</h4>
+            <p>Dành cho khách hàng mới, đơn từ 350.000đ</p>
+            <button class="btn btn-ghost btn-sm copy-code" data-code="NEWBIE50">Sao chép mã</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sản phẩm đang giảm -->
+    <section class="container section">
+      <div class="section-head"><div><span class="eyebrow">Đừng bỏ lỡ</span><h2>Đang được ưa chuộng</h2></div><a class="link-more" href="sanpham.html">Xem tất cả →</a></div>
+      <div class="product-grid" id="hot-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/chatbot.js"></script>
+  <script>
+    initLayout("khuyenmai")
+    document.getElementById("combo-grid").innerHTML =
+      PRODUCTS.filter(function (p) { return p.cat === "Combo" }).map(productCardHTML).join("")
+    var hot = ["espresso", "cold-brew-milk", "danish-cookies", "ethiopia-yirgacheffe"]
+    document.getElementById("hot-grid").innerHTML = hot.map(function (id) { return productCardHTML(getProductById(id)) }).join("")
+    document.querySelectorAll(".copy-code").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var code = btn.dataset.code
+        if (navigator.clipboard) navigator.clipboard.writeText(code)
+        showToast('Đã sao chép mã "' + code + '"')
+      })
+    })
+  </script>
+</body>
+</html>

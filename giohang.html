@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16100c" />
+  <title>Giỏ Hàng - Ember Coffee</title>
+  <meta name="description" content="Giỏ hàng của bạn tại Ember Coffee." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles/default.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+	  <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>/</span>
+        <a href="gioithieu.html">Giới Thiệu</a> <span>/</span>
+		 <a href="khuyenmai.html">Khuyến Mãi</a> <span>/</span> 
+		<a href="sanpham.html"> Sản Phẩm</a> <span>/</span> 
+		 <a href="lienhe.html">Liên Hệ</a> <span>/</span>
+		 <a href="taikhoan.html"> Tài Khoản</a> <span>/</span> 
+        <span id="bc-name">Chi tiết</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Giỏ hàng</span>
+        <h1>Giỏ hàng của bạn</h1>
+      </div>
+    </section>
+
+    <section class="container section cart-layout" id="cart-layout">
+      <div class="cart-main">
+        <div id="cart-items"></div>
+        <p class="empty-state" id="cart-empty" hidden>
+          Giỏ hàng đang trống. <a href="sanpham.html">Tiếp tục mua sắm →</a>
+        </p>
+      </div>
+      <aside class="cart-summary" id="cart-summary">
+        <h3>Tóm tắt đơn hàng</h3>
+        <div class="sum-row"><span>Tạm tính</span><span id="sum-subtotal">0đ</span></div>
+        <div class="sum-row"><span>Phí giao hàng</span><span id="sum-ship">0đ</span></div>
+        <div class="sum-row sum-total"><span>Tổng cộng</span><span id="sum-total">0đ</span></div>
+        <a class="btn btn-primary btn-block" href="thanhtoan.html" id="checkout-btn">Tiến hành thanh toán</a>
+        <a class="btn btn-ghost btn-block" href="sanpham.html">Tiếp tục mua sắm</a>
+        <p class="muted ship-note">Miễn phí giao hàng cho đơn từ 300.000đ.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/giohang.js"></script>
+  <script src="scripts/chatbot.js"></script>
+  <script>initLayout("")</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" class="bg-background">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16100c" />
+  <title>Liên Hệ - Ember Coffee</title>
+  <meta name="description" content="Liên hệ với Ember Coffee - địa chỉ, hotline, email và biểu mẫu liên hệ." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles/default.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Liên hệ</span>
+        <h1>Kết nối với Ember</h1>
+        <p>Chúng tôi luôn sẵn lòng lắng nghe bạn. Gửi tin nhắn hoặc ghé thăm cửa hàng nhé!</p>
+      </div>
+    </section>
+
+    <section class="container section contact-layout">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><h4>Địa chỉ</h4><p class="muted">123 Đường Cà Phê, Quận 1, TP. Hồ Chí Minh</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7A2 2 0 0 1 22 16.9z"/></svg></div>
+          <div><h4>Hotline</h4><p class="muted"><a href="tel:1900123456">1900 1234 56</a></p></div>
+        </div>
+        <div class="contact-item">
+          <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+          <div><h4>Email</h4><p class="muted"><a href="mailto:hello@embercoffee.vn">hello@embercoffee.vn</a></p></div>
+        </div>
+        <div class="contact-item">
+          <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><h4>Giờ mở cửa</h4><p class="muted">Hằng ngày: 7:00 - 22:00</p></div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <h3>Gửi tin nhắn cho chúng tôi</h3>
+        <label class="field"><span>Họ và tên *</span><input class="input" name="name" required /></label>
+        <label class="field"><span>Email *</span><input class="input" type="email" name="email" required /></label>
+        <label class="field"><span>Chủ đề</span><input class="input" name="subject" /></label>
+        <label class="field"><span>Nội dung *</span><textarea class="input" name="message" rows="5" required></textarea></label>
+        <button class="btn btn-primary btn-block" type="submit">Gửi tin nhắn</button>
+      </form>
+    </section>
+
+    <section class="container section">
+      <div class="map-embed">
+        <iframe
+          title="Bản đồ Ember Coffee"
+          src="https://www.google.com/maps?q=Ho+Chi+Minh+City&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/lienhe.js"></script>
+  <script src="scripts/chatbot.js"></script>
+  <script>initLayout("lienhe")</script>
+</body>
+</html>
